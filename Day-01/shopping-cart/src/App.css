@@ -1,0 +1,32 @@
+.product-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product_card {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.product_card:hover{
+  transform: -5px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.product_card h2{
+  color: darkblue;
+}
+.product_card p{
+  color: green;
+}
+.product_card button{
+  background-color: blue;
+  color: white;
+  border-radius: 10px;
+}
